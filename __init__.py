@@ -141,7 +141,7 @@ def my_handler(action, window):
     subprocess.Popen(
         [
             "/rds/prod/tools/ads/default_iode/linux/tools/python/bin/python3",
-            "/home/anaclem/REX.py",
+            "/home/anaclem/REx/REX.py",
             "--input",
             input_dir,
             "--output",
